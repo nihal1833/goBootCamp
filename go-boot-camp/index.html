@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f5ef" />
+    <meta name="description" content="A practical Go programming bootcamp. Build real projects, learn Go fundamentals, and grow your software engineering skills." />
+    <title>Go Bootcamp — Learn by building</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./globals.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Go Bootcamp home"><span class="brand-mark">Go</span><span>bootcamp</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#curriculum">Curriculum</a>
+        <a href="#approach">Our approach</a>
+        <a class="nav-cta" href="mailto:hello@gobootcamp.dev?subject=Go%20Bootcamp%20enquiry">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> A hands-on learning path for curious builders</p>
+          <h1 id="hero-title">Make Go<br /><span>make sense.</span></h1>
+          <p class="hero-intro">Go from your first <code>func main()</code> to building software you’re proud to ship. One clear lesson, one real project at a time.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#curriculum">Explore the curriculum <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#approach">See how it works <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note"><span class="note-rule"></span><span>Practical by design.<br />Beginner-friendly by default.</span></div>
+        </div>
+        <div class="hero-visual" aria-label="A sample Go program in a code editor">
+          <div class="editor-window">
+            <div class="editor-top"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>hello.go</span><span class="editor-label">YOUR FIRST PROGRAM</span></div>
+            <div class="editor-code" aria-hidden="true">
+              <div><span class="line-no">01</span><span class="syntax-muted">package</span> main</div>
+              <div><span class="line-no">02</span></div>
+              <div><span class="line-no">03</span><span class="syntax-muted">import</span> <span class="syntax-string">"fmt"</span></div>
+              <div><span class="line-no">04</span></div>
+              <div><span class="line-no">05</span><span class="syntax-key">func</span> <span class="syntax-function">main</span>() {</div>
+              <div><span class="line-no">06</span>  fmt.<span class="syntax-function">Println</span>(<span class="syntax-string">"Hello, world!"</span>)</div>
+              <div><span class="line-no">07</span>}</div>
+              <div class="editor-output"><span class="output-arrow">›</span> go run hello.go<br /><span class="output-text">Hello, world!</span></div>
+            </div>
+            <div class="editor-footer"><span><span class="status-dot"></span> Ready to run</span><span>go1.22 · UTF-8</span></div>
+          </div>
+          <div class="floating-stamp" aria-hidden="true"><span>LEARN</span><b>by<br />doing</b><span>↘</span></div>
+          <div class="visual-index" aria-hidden="true">01 — 04</div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="What you will learn">
+        <p>LESS THEORY. MORE <span>BUILDING.</span></p>
+        <div class="proof-items"><span><b>01</b> Write idiomatic Go</span><span><b>02</b> Build useful projects</span><span><b>03</b> Understand the why</span></div>
+      </section>
+
+      <section class="curriculum section-wrap" id="curriculum" aria-labelledby="curriculum-title">
+        <div class="section-heading"><div><p class="eyebrow">THE LEARNING PATH</p><h2 id="curriculum-title">Small steps.<br /><span>Real momentum.</span></h2></div><p class="section-aside">A practical route through the essentials—designed to help each new idea click into place.</p></div>
+        <div class="module-grid">
+          <article class="module-card module-card-featured"><div class="module-top"><span class="module-number">01</span><span class="module-tag">START HERE</span></div><h3>Get comfortable<br />with Go</h3><p>Meet the language, set up your tools, and learn the building blocks that make Go feel refreshingly clear.</p><a href="mailto:hello@gobootcamp.dev?subject=Go%20Bootcamp%20curriculum" aria-label="Ask about Get comfortable with Go">Explore module <span aria-hidden="true">↗</span></a><div class="module-glyph" aria-hidden="true">{ }</div></article>
+          <article class="module-card"><div class="module-top"><span class="module-number">02</span><span class="module-tag">CORE SKILLS</span></div><h3>Think in<br />types & functions</h3><p>Work with structs, interfaces, errors, and the patterns you’ll use every day.</p><a href="mailto:hello@gobootcamp.dev?subject=Go%20Bootcamp%20curriculum" aria-label="Ask about Think in types and functions">Explore module <span aria-hidden="true">↗</span></a><div class="module-glyph module-glyph-lines" aria-hidden="true">:=</div></article>
+          <article class="module-card"><div class="module-top"><span class="module-number">03</span><span class="module-tag">MAKE IT WORK</span></div><h3>Build for<br />the real world</h3><p>Bring your skills together in projects that handle data, APIs, and the unexpected.</p><a href="mailto:hello@gobootcamp.dev?subject=Go%20Bootcamp%20curriculum" aria-label="Ask about Build for the real world">Explore module <span aria-hidden="true">↗</span></a><div class="module-glyph module-glyph-circle" aria-hidden="true">go</div></article>
+        </div>
+      </section>
+
+      <section class="approach" id="approach" aria-labelledby="approach-title">
+        <div class="approach-inner"><p class="eyebrow">A BETTER WAY TO LEARN</p><h2 id="approach-title">You don’t learn to swim<br />by reading about water.</h2><div class="approach-bottom"><p>That’s why every concept comes with something to try. Write code, see what happens, make it better. We’ll help you connect the dots as you go.</p><a class="button button-light" href="mailto:hello@gobootcamp.dev?subject=Tell%20me%20about%20Go%20Bootcamp">Let’s talk <span aria-hidden="true">↗</span></a></div><span class="approach-orbit" aria-hidden="true">GO!<br />GO!<br />GO!</span></div>
+      </section>
+
+      <section class="closing section-wrap"><p class="eyebrow">YOUR NEXT LINE STARTS HERE</p><h2>Curious what<br />you could <span>build?</span></h2><a class="button button-primary" href="mailto:hello@gobootcamp.dev?subject=I%20want%20to%20learn%20Go">Start a conversation <span aria-hidden="true">↗</span></a></section>
+    </main>
+    <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">Go</span><span>bootcamp</span></a><p>Make something useful.</p><a href="mailto:hello@gobootcamp.dev">hello@gobootcamp.dev <span aria-hidden="true">↗</span></a><span class="copyright">© 2026 Go Bootcamp</span></footer>
+  </body>
+</html>
